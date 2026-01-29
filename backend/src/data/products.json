@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Royal Cardamom Bloom",
+    "description": "Aromatic cardamom meets Darjeeling gold in a regal fusion",
+    "price": 48,
+    "image": "/images/cardamom-bloom.jpg",
+    "category": "Heritage Blends"
+  },
+  {
+    "id": "2",
+    "name": "Masala Heritage Fusion",
+    "description": "A timeless blend of spices and black tea, handcrafted to perfection",
+    "price": 48,
+    "image": "/images/masala-heritage.jpg",
+    "category": "Heritage Blends"
+  },
+  {
+    "id": "3",
+    "name": "Zesty Ginger Elixir",
+    "description": "Fiery ginger root infused with Assam tea for bold warmth",
+    "price": 48,
+    "image": "/images/ginger-elixir.jpg",
+    "category": "Heritage Blends"
+  }
+]
