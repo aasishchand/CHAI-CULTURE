@@ -6,8 +6,8 @@ const baseClasses =
 export function Button({ children, variant = 'primary', className = '', ...props }) {
   const variantClasses =
     variant === 'ghost'
-      ? 'border-transparent text-deepBrown hover:border-mutedGold/60 hover:bg-lightGold/40'
-      : 'border-mutedGold bg-deepBrown text-warmCream hover:bg-[#2a1916] hover:shadow-card'
+      ? 'border-transparent text-deepBrown hover:border-mutedGold/60 hover:bg-lightGold/40 hover:shadow-[0_0_20px_rgba(212,175,55,0.15)]'
+      : 'border-mutedGold bg-deepBrown text-warmCream hover:bg-[#2a1916] hover:shadow-[0_8px_28px_rgba(62,39,35,0.25),0_0_24px_rgba(212,175,55,0.2)]'
 
   return (
     <motion.button

@@ -37,16 +37,16 @@ export default function Contact() {
   }
 
   return (
-    <main className="mx-auto max-w-2xl px-4 py-12 sm:px-6 lg:px-8">
+    <main className="mx-auto max-w-2xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
       <motion.div
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
       >
-        <h1 className="font-display text-title font-medium text-deepBrown sm:text-[3rem]">
+        <h1 className="font-display text-2xl font-medium text-deepBrown sm:text-title lg:text-[3rem]">
           Get in Touch
         </h1>
-        <p className="mt-2 text-body text-charcoal/80">
+        <p className="mt-1.5 text-sm text-charcoal/80 sm:mt-2 sm:text-body">
           We’d love to hear from you. Send us a message and we’ll respond as soon as we can.
         </p>
       </motion.div>
@@ -56,7 +56,7 @@ export default function Contact() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1, duration: 0.4 }}
         onSubmit={handleSubmit}
-        className="mt-10 space-y-6"
+        className="mt-8 space-y-5 sm:mt-10 sm:space-y-6"
       >
         <div>
           <label htmlFor="contact-name" className="mb-2 block text-small font-medium text-deepBrown">
@@ -68,7 +68,7 @@ export default function Contact() {
             name="name"
             value={form.name}
             onChange={handleChange}
-            className="w-full rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3 text-body text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30"
+            className="w-full rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3.5 text-base text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30 min-h-[44px] sm:min-h-0"
             placeholder="Your name"
             aria-required="true"
             aria-invalid={!!errors.name}
@@ -90,7 +90,7 @@ export default function Contact() {
             name="email"
             value={form.email}
             onChange={handleChange}
-            className="w-full rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3 text-body text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30"
+            className="w-full rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3.5 text-base text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30 min-h-[44px] sm:min-h-0"
             placeholder="you@example.com"
             aria-required="true"
             aria-invalid={!!errors.email}
@@ -112,7 +112,7 @@ export default function Contact() {
             value={form.message}
             onChange={handleChange}
             rows={5}
-            className="w-full resize-y rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3 text-body text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30"
+            className="w-full min-h-[120px] resize-y rounded-xl border border-lightGold/70 bg-warmCream px-4 py-3.5 text-base text-charcoal placeholder:text-charcoal/50 focus:border-mutedGold focus:outline-none focus:ring-2 focus:ring-mutedGold/30"
             placeholder="Your message"
             aria-required="true"
             aria-invalid={!!errors.message}
@@ -138,7 +138,7 @@ export default function Contact() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.2 }}
-        className="mt-12 flex flex-wrap items-center justify-center gap-6 border-t border-lightGold/40 pt-8"
+        className="mt-10 flex flex-wrap items-center justify-center gap-4 border-t border-lightGold/40 pt-6 sm:gap-6 sm:pt-8"
       >
         <a
           href="mailto:hello@chaiculture.com"
