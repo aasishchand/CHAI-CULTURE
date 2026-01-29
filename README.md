@@ -2,6 +2,15 @@
 
 A premium, Shopify-caliber e-commerce storefront for **Chai Culture**, an Indian heritage tea brand. Built with React (Vite), Tailwind CSS, Framer Motion, and Express.
 
+## Screenshots
+
+| | | |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| ![Home / Hero](Screenshots/Screenshot%202026-01-29%20221256.png) | ![Home](Screenshots/Screenshot%202026-01-29%20221400.png) | ![Home](Screenshots/Screenshot%202026-01-29%20221436.png) |
+| ![Shop / Collection](Screenshots/Screenshot%202026-01-29%20221524.png) | ![Product](Screenshots/Screenshot%202026-01-29%20221555.png) | ![Product](Screenshots/Screenshot%202026-01-29%20221643.png) |
+| ![About](Screenshots/Screenshot%202026-01-29%20221729.png) | ![Contact](Screenshots/Screenshot%202026-01-29%20221805.png) | ![Scroll progress](Screenshots/Screenshot%202026-01-29%20221845.png) |
+| ![Chai Culture](Screenshots/Screenshot%202026-01-29%20221912.png) | | |
+
 ## Quick Start
 
 ### Backend (API)
